@@ -2,9 +2,12 @@
 """Write the funniest one-line excuse for oversleeping (<=120 chars)."""
 import os
 
+# Revision: cut the apology and the explanation, keep the six-year
+# routine and the exact 6:12, and end on the image instead of "silent" —
+# a garbage truck that tiptoes is the joke, so it gets the last word.
 LINE = (
-    "My toddler renamed my 7 a.m. alarm 'Dinosaur Parade,' set it "
-    "to silent, and I woke up extinct."
+    "For six years the 6:12 garbage truck was my alarm; "
+    "today it went electric and tiptoed."
 )
 
 
